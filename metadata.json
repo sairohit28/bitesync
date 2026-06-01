@@ -1,0 +1,6 @@
+{
+  "name": "BiteSync",
+  "description": "BiteSync is a vibrant, premium social and health-focused food delivery platform featuring 'Foodie Fleets' group ordering, Taste Match Circles blogger recommendations, AI health profiling, dynamic macro tracking, Mystery Munch wheel spinning, and AR menu previews.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
